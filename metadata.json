@@ -1,0 +1,5 @@
+{
+  "name": "FG Imóveis",
+  "description": "Uma aplicação web de imobiliária para buscar, visualizar e gerenciar anúncios de venda e aluguel de imóveis como casas, apartamentos e terrenos.",
+  "requestFramePermissions": []
+}
